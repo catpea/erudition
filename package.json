@@ -1,24 +1,19 @@
 {
   "type": "module",
-
   "name": "erudition",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Enahnced Browser Testing Systems",
   "main": "background.js",
-
   "scripts": {
     "save": "git add .; git commit -m 'Updated Release'; npm version patch; npm publish; git push --follow-tags;",
     "dev": "erudition",
     "server": "http-server -c-1 -o test.html",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-
   "devDependencies": {
     "erudition": "erudition"
   },
   "keywords": [],
-
-
   "author": "catpea (https://github.com/catpea)",
   "license": "MIT",
   "repository": {
@@ -33,5 +28,4 @@
     "type": "github",
     "url": "https://github.com/sponsors/catpea"
   }
-
 }
