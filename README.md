@@ -1,4 +1,4 @@
-# Capabilities
+# Erudition
 Enahnced Browser Testing System
 
 This is a work in progress, currently a side pane example, that enables safe communication between browser and addons.

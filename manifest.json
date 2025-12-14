@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Erudition",
-  "description": "LLMs as language compilers for event systems",
+  "description": "Enahnced Browser Testing System",
   "version": "1.0",
 
   "browser_specific_settings": {
