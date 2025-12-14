@@ -1,0 +1,39 @@
+{
+  "manifest_version": 2,
+  "name": "Erudition",
+  "description": "LLMs as language compilers for event systems",
+  "version": "1.0",
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "erudition@local.dev",
+      "strict_min_version": "54.0a1"
+    }
+  },
+
+  "sidebar_action": {
+    "default_title": "Erudition",
+    "default_panel": "src/sidebar/panel.html"
+  },
+
+  "background": {
+    "scripts": ["src/background.js"]
+  },
+
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["src/orders.js", "src/content.js"]
+  }],
+
+  "permissions": [
+    "storage",
+    "tabs",
+    "bookmarks"
+  ],
+
+  "commands": {
+    "_execute_sidebar_action": {
+      "suggested_key": { "default": "Ctrl+Shift+U" }
+    }
+  }
+}
